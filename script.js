@@ -1,5 +1,4 @@
 import { Application } from 'https://esm.sh/@splinetool/runtime';
-
 const canvas = document.getElementById('canvas3d');
 const app = new Application(canvas);
 app.load('https://prod.spline.design/ZAMB481XbLJ-mcXU/scene.splinecode');
